@@ -79,10 +79,10 @@ Welcome to the comprehensive documentation for **CallPyBack** - an advanced Pyth
 
 ## 🔗 External Resources
 
-- **GitHub Repository**: [[CallPyBack on GitHub](https://github.com/yourusername/callpyback)](https://github.com/yourusername/callpyback)
+- **GitHub Repository**: [[CallPyBack on GitHub](https://github.com/adnanhd/callpyback)](https://github.com/adnanhd/callpyback)
 - **PyPI Package**: [[CallPyBack on PyPI](https://pypi.org/project/callpyback/)](https://pypi.org/project/callpyback/)
-- **Issue Tracker**: [[Report Issues](https://github.com/yourusername/callpyback/issues)](https://github.com/yourusername/callpyback/issues)
-- **Discussions**: [[Community Discussions](https://github.com/yourusername/callpyback/discussions)](https://github.com/yourusername/callpyback/discussions)
+- **Issue Tracker**: [[Report Issues](https://github.com/adnanhd/callpyback/issues)](https://github.com/adnanhd/callpyback/issues)
+- **Discussions**: [[Community Discussions](https://github.com/adnanhd/callpyback/discussions)](https://github.com/adnanhd/callpyback/discussions)
 
 ## 💡 Design Philosophy
 
@@ -162,9 +162,9 @@ Throughout this wiki, we use consistent color coding:
 
 We welcome contributions to improve this documentation:
 
-1. **Found an error?** [[Open an issue](https://github.com/yourusername/callpyback/issues)](https://github.com/yourusername/callpyback/issues)
-2. **Want to add content?** [[Submit a pull request](https://github.com/yourusername/callpyback/pulls)](https://github.com/yourusername/callpyback/pulls)
-3. **Have questions?** [[Start a discussion](https://github.com/yourusername/callpyback/discussions)](https://github.com/yourusername/callpyback/discussions)
+1. **Found an error?** [[Open an issue](https://github.com/adnanhd/callpyback/issues)](https://github.com/adnanhd/callpyback/issues)
+2. **Want to add content?** [[Submit a pull request](https://github.com/adnanhd/callpyback/pulls)](https://github.com/adnanhd/callpyback/pulls)
+3. **Have questions?** [[Start a discussion](https://github.com/adnanhd/callpyback/discussions)](https://github.com/adnanhd/callpyback/discussions)
 4. **Need clarification?** [[Contact the maintainers](mailto:adnanharundogan@gmail.com)](mailto:adnanharundogan@gmail.com)
 
 ---
