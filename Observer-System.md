@@ -10,30 +10,31 @@
 <li><strong>Error Isolation</strong>: Observer failures don't impact function execution or other observers</li>
 </ul>
 <h2>🏗️ Architecture</h2>
-<pre><code class="language-python">┌─────────────────────────────────────────────────────────────┐
+<pre><code class="language-python">
+┌─────────────────────────────────────────────────────────────┐
 │                    Observer Pattern                         │
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
 │  ┌─────────────────┐      ┌─────────────────────────────┐   │
-│  │   CallPyBack    │      │     Observer Manager       │   │
-│  │   Decorator     │────▶ │                             │   │
+│  │   CallPyBack    │      │     Observer Manager        │   │
+│  │   Decorator     │────▶│                             │   │
 │  │                 │      │ • Add/Remove Observers      │   │
-│  │ • Function Exec │      │ • Priority Sorting         │   │
-│  │ • State Changes │      │ • Thread-Safe Notification │   │
-│  │ • Error Handling│      │ • Error Isolation          │   │
+│  │ • Function Exec │      │ • Priority Sorting          │   │
+│  │ • State Changes │      │ • Thread-Safe Notification  │   │
+│  │ • Error Handling│      │ • Error Isolation           │   │
 │  └─────────────────┘      └─────────────────────────────┘   │
 │           │                              │                  │
 │           │ ExecutionContext             │ notify()         │
 │           ▼                              ▼                  │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │                 Observers                           │   │
-│  │                                                     │   │
-│  │ ┌─────────────┐ ┌─────────────┐ ┌─────────────┐    │   │
-│  │ │  Observer1  │ │  Observer2  │ │  Observer3  │    │   │
-│  │ │ Priority:100│ │ Priority: 50│ │ Priority: 10│    │   │
-│  │ │ States: ALL │ │ States:SUCC │ │ States:FAIL │    │   │
-│  │ └─────────────┘ └─────────────┘ └─────────────┘    │   │
-│  └─────────────────────────────────────────────────────┘   │
+│  ┌─────────────────────────────────────────────────────┐    │
+│  │                 Observers                           │    │
+│  │                                                     │    │
+│  │ ┌─────────────┐ ┌─────────────┐ ┌─────────────┐     │    │
+│  │ │  Observer1  │ │  Observer2  │ │  Observer3  │     │    │
+│  │ │ Priority:100│ │ Priority: 50│ │ Priority: 10│     │    │
+│  │ │ States: ALL │ │ States:SUCC │ │ States:FAIL │     │    │
+│  │ └─────────────┘ └─────────────┘ └─────────────┘     │    │
+│  └─────────────────────────────────────────────────────┘    │
 └─────────────────────────────────────────────────────────────┘
 </code></pre>
 <h2>🔧 Observer Interface</h2>
